@@ -13,6 +13,23 @@ export default function GallerySection() {
   const [activeLightboxIndex, setActiveLightboxIndex] = useState<number | null>(null);
 
   const galleryItems = [
+    // 14 Exact Tournament Winner Posters
+    { id: 101, src: "/images/tournaments/druhi-roy-rank-1.jpg" },
+    { id: 102, src: "/images/tournaments/sharanya-mukherjee-rank-1.jpg" },
+    { id: 103, src: "/images/tournaments/sourik-jana-rank-1.jpg" },
+    { id: 104, src: "/images/tournaments/rajanya-deb-rank-1.jpg" },
+    { id: 105, src: "/images/tournaments/sreejit-mukherjee-rank-2.jpg" },
+    { id: 106, src: "/images/tournaments/hridansh-chakroborty-rank-2.jpg" },
+    { id: 107, src: "/images/tournaments/udit-bhakta-rank-2.jpg" },
+    { id: 108, src: "/images/tournaments/anshukh-roy-rank-3.jpg" },
+    { id: 109, src: "/images/tournaments/adrisha-sarkar-rank-3.jpg" },
+    { id: 110, src: "/images/tournaments/ivan-maity-rank-4.jpg" },
+    { id: 111, src: "/images/tournaments/priyansh-raha-rank-4.jpg" },
+    { id: 112, src: "/images/tournaments/riddhimaan-debnath-rank-4.jpg" },
+    { id: 113, src: "/images/tournaments/aitijhya-agniv-rank-5.jpg" },
+    { id: 114, src: "/images/tournaments/nimagna-halder-rank-5.jpg" },
+
+    // Established Hall of Fame & Academy Photos
     { id: 1, src: "/images/achievements/debayan-majumder-fide.jpg" },
     { id: 2, src: "/images/achievements/nishka-mandal-scotland-champion.jpg" },
     { id: 3, src: "/images/achievements/samriddho-roy-champion.jpg" },

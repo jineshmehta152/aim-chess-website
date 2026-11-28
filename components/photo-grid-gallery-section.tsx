@@ -12,6 +12,23 @@ export default function PhotoGridGallerySection() {
   const [activeLightboxIndex, setActiveLightboxIndex] = useState<number | null>(null);
 
   const galleryImages = [
+    // 14 Exact Tournament Winner Posters
+    { id: 101, src: "/images/tournaments/druhi-roy-rank-1.jpg", alt: "Druhi Roy Rank 1 Winner Monthly Tournament" },
+    { id: 102, src: "/images/tournaments/sharanya-mukherjee-rank-1.jpg", alt: "Sharanya Mukherjee Rank 1 Winner Senior Batch" },
+    { id: 103, src: "/images/tournaments/sourik-jana-rank-1.jpg", alt: "Sourik Jana Rank 1 Winner Bhatrapally Center" },
+    { id: 104, src: "/images/tournaments/rajanya-deb-rank-1.jpg", alt: "Rajanya Deb Rank 1 Narayana Newtown Inter-School Chess Tournament" },
+    { id: 105, src: "/images/tournaments/sreejit-mukherjee-rank-2.jpg", alt: "Sreejit Mukherjee Rank 2 Kids Batch" },
+    { id: 106, src: "/images/tournaments/hridansh-chakroborty-rank-2.jpg", alt: "Hridansh Chakroborty Rank 2 Senior Batch" },
+    { id: 107, src: "/images/tournaments/udit-bhakta-rank-2.jpg", alt: "Udit Bhakta Rank 2 Bhatrapally Center" },
+    { id: 108, src: "/images/tournaments/anshukh-roy-rank-3.jpg", alt: "Anshukh Roy Rank 3 Kids Batch" },
+    { id: 109, src: "/images/tournaments/adrisha-sarkar-rank-3.jpg", alt: "Adrisha Sarkar Rank 3 Kids Batch" },
+    { id: 110, src: "/images/tournaments/ivan-maity-rank-4.jpg", alt: "Ivan Maity Rank 4 Kids Batch" },
+    { id: 111, src: "/images/tournaments/priyansh-raha-rank-4.jpg", alt: "Priyansh Raha Rank 4 Kids Batch" },
+    { id: 112, src: "/images/tournaments/riddhimaan-debnath-rank-4.jpg", alt: "Riddhimaan Debnath Rank 4 Bhatrapally Center" },
+    { id: 113, src: "/images/tournaments/aitijhya-agniv-rank-5.jpg", alt: "Aitijhya & Agniv Rank 5 Kids Batch" },
+    { id: 114, src: "/images/tournaments/nimagna-halder-rank-5.jpg", alt: "Nimagna Halder Rank 5 Bhatrapally Center" },
+
+    // Established Hall of Fame & Gallery Photos
     { id: 1, src: "/images/achievements/debayan-majumder-fide.jpg", alt: "Debayan Majumder FIDE Rating 1489" },
     { id: 2, src: "/images/achievements/nishka-mandal-scotland-champion.jpg", alt: "Nishka Mandal Scotland Albyn Trophy Champion" },
     { id: 3, src: "/images/achievements/samriddho-roy-champion.jpg", alt: "Samriddho Roy State Level Champion" },
