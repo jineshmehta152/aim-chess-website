@@ -259,7 +259,7 @@ export default function StudentLoginModal() {
                     </label>
                     <button
                       type="button"
-                      onClick={() => alert("Please contact academy admin at contact@aimchessacademy.com or WhatsApp +91 99034 52493 to reset your AIM Chess ID password.")}
+                      onClick={() => alert("Please contact academy admin at aimchessacademy.official@gmail.com or WhatsApp +91 99034 52493 to reset your AIM Chess ID password.")}
                       className="text-[11px] font-bold text-[#0c71c3] hover:underline cursor-pointer"
                     >
                       Forgot password?

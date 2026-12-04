@@ -96,7 +96,7 @@ export default async function LocaleLayout({ children, params }: Props) {
     "name": "Aim Chess Academy",
     "image": "https://aimchessacademy.com/logo.png",
     "telephone": "+91 99034 52493",
-    "email": "contact@aimchessacademy.com",
+    "email": "aimchessacademy.official@gmail.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Nabapally, Choto Bazar, Surendranath Colony",

@@ -406,7 +406,7 @@ export default function Footer() {
               <div className="flex items-start gap-2.5">
                 <Mail className="w-4 h-4 text-[#00aeef] shrink-0 mt-0.5" />
                 <a href={getEmailUrl()} className="text-slate-200 hover:text-[#00aeef] transition-colors break-all">
-                  {email || "contact@aimchessacademy.com"}
+                  {email || "aimchessacademy.official@gmail.com"}
                 </a>
               </div>
 

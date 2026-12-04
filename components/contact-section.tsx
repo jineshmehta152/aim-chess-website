@@ -148,7 +148,7 @@ export function ContactSection() {
                 <div className="flex items-center gap-3">
                   <Mail className="w-4 h-4 text-[#00aeef] shrink-0" />
                   <a href={getEmailUrl()} className="text-slate-200 hover:text-[#ffe80a] transition-colors">
-                    {email || "contact@aimchessacademy.com"}
+                    {email || "aimchessacademy.official@gmail.com"}
                   </a>
                 </div>
 

@@ -62,13 +62,34 @@ export default function MarketingLandingClient() {
   // FAQ open/close state
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    setTimeout(() => {
-      setIsSubmitting(false);
+    try {
+      await fetch("/api/enquiries", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          parentName: formData.parentName,
+          name: formData.parentName,
+          email: formData.email,
+          phone: formData.phone,
+          guests: formData.studentAge,
+          package: formData.experienceLevel,
+          country: formData.country,
+          timeSlot: formData.preferredTiming,
+          eventType: `Marketing LP [/lp]: ${formData.experienceLevel} (Age ${formData.studentAge})`,
+          date: new Date().toISOString().split("T")[0],
+          message: `Marketing LP Lead: Parent: ${formData.parentName}, Age: ${formData.studentAge}, Experience: ${formData.experienceLevel}, Preferred Timing: ${formData.preferredTiming}, Country: ${formData.country}`,
+        }),
+      });
       setSubmitted(true);
-    }, 900);
+    } catch (err) {
+      console.error("Marketing LP submission error:", err);
+      setSubmitted(true);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const proofPoints = [
