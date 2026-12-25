@@ -245,3 +245,35 @@
 .animate-flag-ticker-slow:active {
   animation-play-state: paused;
 }
+
+/* Subtle Festive Snowfall Animation */
+@keyframes festiveFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.75;
+  }
+  90% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(var(--snow-drift, 24px), 108vh, 0) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.animate-festive-fall {
+  animation-name: festiveFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-festive-fall {
+    animation: none !important;
+    display: none !important;
+  }
+}

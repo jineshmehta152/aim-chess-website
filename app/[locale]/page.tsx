@@ -12,6 +12,9 @@ import VideoTestimonialsSection from "@/components/video-testimonials-section";
 import TestimonialsSection from "@/components/testimonials-section";
 import FaqSection from "@/components/faq-section";
 import CtaSection from "@/components/cta-section";
+import FestiveHomepageBanner from "@/components/festive/festive-homepage-banner";
+import FestiveDecemberSection from "@/components/festive/festive-december-section";
+import NewYearChallengeSection from "@/components/festive/new-year-challenge-section";
 
 type Props = {
   params: {
@@ -25,6 +28,7 @@ export default function HomePage({ params }: Props) {
 
   return (
     <div className="min-h-screen">
+      <FestiveHomepageBanner />
       <HeroSection />
       <MetricsStripSection />
       <AboutSection />
@@ -32,6 +36,9 @@ export default function HomePage({ params }: Props) {
       <FeaturedChampionVideoSection />
       {/* Tournament Winners Scrolling Carousel */}
       <TournamentWinnersCarousel />
+      {/* Temporary Christmas & New Year 2027 Makeover Sections */}
+      <FestiveDecemberSection />
+      <NewYearChallengeSection />
       <WhyChooseUsSection />
       <PartiesSection />
       <ActivitiesSection />

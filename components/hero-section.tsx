@@ -5,6 +5,8 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useBookingModal } from "@/context/booking-modal-context";
 import { GlobalFlagsTicker } from "@/components/global-flags-ticker";
+import { IS_FESTIVE_SEASON } from "@/lib/festive-config";
+import { FestiveChessIcon } from "@/components/festive/festive-homepage-banner";
 import { Calendar, ArrowRight, Sparkles, CheckCircle2, Trophy, Star, ShieldCheck } from "lucide-react";
 
 export function HeroSection() {
@@ -42,9 +44,20 @@ export function HeroSection() {
           <div className="lg:col-span-6 space-y-6 text-left">
             
             {/* Eyebrow Title */}
-            <div className="inline-flex items-center gap-2 px-3.5 xs:px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-[#00aeef]/40 text-white text-[11px] xs:text-xs sm:text-sm font-extrabold shadow-sm max-w-full">
-              <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#ffe80a] shrink-0" />
-              <span className="truncate">AIM Chess Academy: <span className="text-[#ffe80a] font-bold">Empowering Young Minds</span></span>
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="inline-flex items-center gap-2 px-3.5 xs:px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-[#00aeef]/40 text-white text-[11px] xs:text-xs sm:text-sm font-extrabold shadow-sm max-w-full">
+                <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#ffe80a] shrink-0" />
+                <span className="truncate">AIM Chess Academy: <span className="text-[#ffe80a] font-bold">Empowering Young Minds</span></span>
+              </div>
+              {IS_FESTIVE_SEASON && (
+                <a
+                  href="#new-year-challenge"
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#991b1b]/90 hover:bg-[#b91c1c] border border-[#ffe80a]/70 text-white text-[11px] font-black shadow-sm transition-transform hover:scale-105"
+                >
+                  <FestiveChessIcon className="w-4 h-4" />
+                  <span>Holiday Edition · 2027</span>
+                </a>
+              )}
             </div>
 
             {/* Main Hero Headline */}

@@ -8,6 +8,7 @@ import StickyWhatsApp from "@/components/sticky-whatsapp";
 import BookingModal from "@/components/booking-modal";
 import StudentLoginModal from "@/components/student-login-modal";
 import Ga4Tracker from "@/components/ga4-tracker";
+import FestiveSnowfall from "@/components/festive/festive-snowfall";
 import { BookingModalProvider } from "@/context/booking-modal-context";
 import { SiteSettingsProvider } from "@/context/site-settings-context";
 import { CountrySelectorProvider } from "@/components/country-selector-modal";
@@ -136,6 +137,7 @@ export default async function LocaleLayout({ children, params }: Props) {
               <StickyWhatsApp />
               <BookingModal />
               <StudentLoginModal />
+              <FestiveSnowfall />
               <Ga4Tracker />
             </div>
 
